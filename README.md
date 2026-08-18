@@ -4,7 +4,7 @@ Class Widgets 2 侧插件，为 SecAgent 连接插件提供普通 HTTP JSON 服�
 
 插件启动后监听 `127.0.0.1:18765`（被占用时会尝试后面 9 个端口），提供 `/health`、`/tools` 和 `/tools/{name}` 接口，用于换课、编辑课表和调整设置。令牌写在 `~/.class-widgets/secagent-bridge.json`。永久改课表前会备份到课表目录 `secagent-backups/`。
 
-SecAgent 端请安装 [Class-Widgets-SecAgent-Connector](https://github.com/SECTL/Class-Widgets-SecAgent-Connector)；连接插件会自动重试并在服务可用时注册工具和 Skill。
+SecAgent 端请安装 [Class-Widgets-SecAgent-Connector](https://github.com/lyh2011/Class-Widgets-SecAgent-Connector)；连接插件会自动重试并在服务可用时注册工具和 Skill。
 
 完整说明见 [docs/plugins.md](docs/plugins.md)。
 

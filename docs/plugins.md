@@ -12,8 +12,8 @@ Class Widgets 2 与 SecAgent 各安装一个插件后，SecAgent 就可以在本
 
 两边必须装在**同一台电脑**上。
 
-- Class Widgets 插件：[SECTL/Class-Widgets-SecAgent-Plugin](https://github.com/SECTL/Class-Widgets-SecAgent-Plugin)
-- SecAgent 连接插件：[SECTL/Class-Widgets-SecAgent-Connector](https://github.com/SECTL/Class-Widgets-SecAgent-Connector)
+- Class Widgets 插件：[lyh2011/Class-Widgets-SecAgent-Plugin](https://github.com/lyh2011/Class-Widgets-SecAgent-Plugin)
+- SecAgent 连接插件：[lyh2011/Class-Widgets-SecAgent-Connector](https://github.com/lyh2011/Class-Widgets-SecAgent-Connector)
 
 分发包在各仓库 Releases：
 
