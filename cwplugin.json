@@ -1,0 +1,12 @@
+{
+  "id": "com.sectl.secagent-bridge",
+  "name": "SecAgent 桥接",
+  "version": "1.0.0",
+  "api_version": ">=0.4.2",
+  "entry": "main.py",
+  "author": "SECTL",
+  "description": "在 Class Widgets 内提供本机 HTTP 服务，供 SecAgent 换课、编辑课表和调整设置。",
+  "url": "https://github.com/SECTL/Class-Widgets-SecAgent-Plugin",
+  "readme": "README.md",
+  "icon": "icon.png"
+}

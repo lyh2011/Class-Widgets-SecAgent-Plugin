@@ -1,0 +1,14 @@
+[project]
+name = "com-sectl-secagent-bridge"
+version = "1.0.0"
+description = "Loopback HTTP bridge so SecAgent can operate Class Widgets."
+authors = [
+    {name = "cw2-sec-plugin"},
+]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
